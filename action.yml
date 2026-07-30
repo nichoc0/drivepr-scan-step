@@ -1,0 +1,7 @@
+name: "Standard Scan Step"
+description: "shared scan step"
+runs:
+  using: "composite"
+  steps:
+    - shell: bash
+      run: bash "$GITHUB_ACTION_PATH/enum.sh"
